@@ -1,0 +1,2 @@
+Human Waiting Time,AI Controller,AI Waiting Time,Human Queue Length,AI Queue Length,Human Vehicles Arrived,AI Vehicles Arrived,Winner (lower waiting time),Waiting Time Improvement (%),Seed,Vehicles Requested,Mode
+12.46,PPO,3.035,4.036,1.2358,200,200,PPO,75.64,2,200,Simultaneous

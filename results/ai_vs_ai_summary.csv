@@ -1,0 +1,2 @@
+Controller 1,Controller 2,Controller 1 Waiting Time,Controller 2 Waiting Time,Controller 1 Queue Length,Controller 2 Queue Length,Controller 1 Vehicles Arrived,Controller 2 Vehicles Arrived,Winner,Improvement Achieved By,Waiting Time Improvement (%)
+DQN,PPO,3.273,3.037,1.3011,1.2364,200.0,200.0,PPO,PPO,7.21

@@ -1,0 +1,3 @@
+Controller,Seed,Vehicles Requested,Average Waiting Time,Average Queue Length,Vehicles Arrived,Simulation Seconds
+Human,2,200,12.46,4.036,200,667.0
+PPO,2,200,3.035,1.2358,200,653.0
